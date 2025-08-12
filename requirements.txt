@@ -1,0 +1,21 @@
+# LangGraph and LangChain - Compatible versions
+langgraph==0.0.55
+langchain==0.2.12
+langchain-core==0.2.27
+langchain-community==0.2.11
+
+# HTTP requests - Simple approach
+requests==2.32.3
+
+# Vector Database
+faiss-cpu==1.8.0
+sentence-transformers==2.7.0
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.7.4
+typing-extensions==4.11.0
+
+# Data Processing
+numpy==1.26.4
+pandas==2.2.2

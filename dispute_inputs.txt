@@ -1,0 +1,17 @@
+Sample Legal Cases/Queries for Input:
+Based on your data, here are realistic Dutch legal cases users can input:
+
+1. Tax Law Cases (Belastingrecht):
+
+"Een ondernemer heeft jarenlang te weinig belasting betaald door onjuiste aangifte. De Belastingdienst eist nu nabetaling plus boetes. De ondernemer beweert dat hij te goeder trouw heeft gehandeld."
+"Een bedrijf krijgt een naheffing voor onroerende zaakbelasting omdat de gemeente stelt dat hun pand verkeerd is geclassificeerd. Het bedrijf betwist deze classificatie."
+
+2. Social Security Cases (Sociale Zekerheid):
+
+"Een werknemer is afgekeurd voor de WIA maar betwist de beoordeling van zijn arbeidsgeschiktheid door de verzekeringsarts van het UWV."
+"Een AOW-gerechtigde moet geld terugbetalen aan de SVB wegens eerder ten onrechte ontvangen uitkering. Hij betwist de hoogte van het maandelijks af te lossen bedrag."
+
+3. Employment Law Cases (Arbeidsrecht):
+
+"Een werknemer is ontslagen wegens vermeende diefstal. Hij beweert onschuldig te zijn en eist schadevergoeding voor onterecht ontslag."
+"Een werkgever wil een werknemer ontslaan wegens langdurige ziekte. De werknemer stelt dat dit discriminatie is op basis van handicap."
